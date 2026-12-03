@@ -1,0 +1,544 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #e5e5e5;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 990px;
+    margin: auto;
+}
+
+
+
+.tepa {
+    height: 20px;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 70px;
+    padding-right: 70px;
+}
+
+.address,
+.phone {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.address img,
+.phone img {
+    width: 10px;
+    height: 10px;
+}
+
+.tepa p {
+    font-size: 8px;
+    color: #000;
+}
+
+.sarik__tepa {
+    height: 50px;
+    background-color: #E47500;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 45px;
+}
+
+.LoGO {
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.sarik__tepa nav {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.sarik__tepa nav a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 12px;
+}
+
+.active {
+    position: relative;
+}
+
+.active::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    background-color: #fff;
+    border-radius: 50%;
+    position: absolute;
+    left: -15px;
+    top: 3px;
+}
+
+.sarik__tepa button {
+    width: 90px;
+    height: 30px;
+    background-color: #fff;
+    border: none;
+    border-radius: 5px;
+    color: #E47500;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+/* Hero */
+
+.hero {
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+}
+
+.hero__text {
+    width: 445px;
+    height: 462px;
+    background-color: rgba(226, 122, 12, 0.12);
+    flex-shrink: 0;
+}
+
+.hero__image {
+    width: 445px;
+    height: 462px;
+    flex-shrink: 0;
+}
+
+.hero__image img {
+    width: 445px;
+    height: 462px;
+    object-fit: cover;
+}
+
+.tekst__main {
+    padding-top: 100px;
+    padding-left: 42px;
+}
+
+.tekst__main nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.tekst__main nav a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 12px;
+}
+
+.tekst__main nav .about {
+    color: gold;
+}
+
+.tekst__main__2 h1 {
+    font-size: 40px;
+    line-height: 1.3;
+    width: 360px;
+    margin-left: 42px;
+    margin-top: 30px;
+    font-weight: 700;
+}
+
+/* Why work with us */
+
+.why-section {
+    background-color: #fff;
+    padding: 80px 40px 100px;
+}
+
+.why-title {
+    font-size: 18px;
+    color: #222;
+    margin-bottom: 50px;
+}
+
+.cards {
+    display: flex;
+    gap: 30px;
+}
+
+.card {
+    width: 260px;
+    height: 240px;
+    background-color: white;
+    border-radius: 15px;
+    padding: 44px 25px 25px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.05);
+}
+
+.card--gray {
+    background-color: #f5f5f5;
+    box-shadow: none;
+}
+
+.card__top {
+    width: 96px;
+    height: 27px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+}
+
+.card__top p {
+    font-size: 10px;
+}
+
+.card__top--purple {
+    background-color: #f5e3fc;
+}
+
+.card__top--purple p {
+    color: #a020c0;
+}
+
+.card__top--orange {
+    background-color: #f5e1d9;
+}
+
+.card__top--orange p {
+    color: #e74c3c;
+}
+
+.card__top--green {
+    background-color: #d9f3eb;
+}
+
+.card__top--green p {
+    color: #00a86b;
+}
+
+.card h3 {
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 18px;
+    margin-bottom: 18px;
+}
+
+.card__text {
+    font-size: 10px;
+    line-height: 18px;
+    color: #555;
+}
+
+
+
+.about__section {
+    width: 100%;
+    min-height: 603px;
+    background-color: #f5f5f5;
+    display: flex;
+    align-items: center;
+    gap: 58px;
+    padding: 50px 54px;
+}
+
+.about__image {
+    width: 310px;
+    height: 307px;
+    flex-shrink: 0;
+}
+
+.about__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about__content {
+    width: 360px;
+}
+
+.about__label {
+    font-size: 10px;
+    color: #E47500;
+    margin-bottom: 16px;
+}
+
+.about__content h2 {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 27px;
+    color: #111;
+    margin-bottom: 22px;
+}
+
+.about__text {
+    font-size: 11px;
+    line-height: 20px;
+    color: #333;
+}
+
+/* Our Team */
+
+.poople {
+    width: 100%;
+    margin-top: 100px;
+    padding-bottom: 40px;
+}
+
+.Our_Team {
+    font-size: 24px;
+    margin-left: 50px;
+    margin-bottom: 25px;
+}
+
+.img__people {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+/* Partnership */
+
+.partnership {
+    width: 100%;
+    height: 253px;
+    background-color: #f5f5f5;
+    padding: 65px 70px;
+}
+
+.partnership h2 {
+    font-size: 16px;
+    color: #222;
+}
+
+.partners {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 55px;
+}
+
+.partner {
+    display: flex;
+    align-items: center;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.university {
+    color: #777;
+    font-size: 14px;
+    font-style: italic;
+}
+
+.jumeirah {
+    color: #555;
+    font-family: Georgia, serif;
+    font-size: 21px;
+}
+
+.mega {
+    color: #168ca0;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.mega span {
+    color: #21b9c5;
+    font-size: 11px;
+    margin-left: 5px;
+}
+
+.client {
+    color: #555;
+    font-size: 13px;
+}
+
+.client__logo {
+    font-size: 35px;
+    font-weight: 700;
+    color: #52605f;
+    margin-right: 5px;
+}
+
+.biotech {
+    color: #0876ad;
+    font-size: 17px;
+}
+
+
+
+.newsletter {
+    width: 100%;
+    background-color: #fff;
+    padding: 100px 70px;
+}
+
+.newsletter h2 {
+    font-size: 18px;
+    color: #222;
+}
+
+.newsletter__text {
+    font-size: 11px;
+    line-height: 20px;
+    color: #555;
+    margin-top: 17px;
+}
+
+.subscribe {
+    width: 100%;
+    height: 118px;
+    background-color: #1b1b1b;
+    border-radius: 12px;
+    margin-top: 45px;
+    padding: 25px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.subscribe__text h2 {
+    color: #fff;
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+.subscribe__text p {
+    color: #ddd;
+    font-size: 11px;
+    line-height: 18px;
+}
+
+.subscribe__form {
+    width: 240px;
+    height: 35px;
+    background-color: #fff;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    padding: 4px;
+}
+
+.subscribe__form input {
+    width: 165px;
+    height: 27px;
+    border: none;
+    outline: none;
+    padding-left: 15px;
+    font-size: 9px;
+}
+
+.subscribe__form button {
+    width: 65px;
+    height: 27px;
+    background-color: #E47500;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 9px;
+    cursor: pointer;
+}
+
+
+
+.footer {
+    width: 100%;
+    background-color: #1b1b1b;
+    color: #fff;
+}
+
+.footer__main {
+    min-height: 182px;
+    padding: 40px 65px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer__logo h2 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.footer__logo p {
+    font-size: 11px;
+    line-height: 18px;
+    color: #ccc;
+}
+
+.footer__logo .company {
+    margin-top: 20px;
+}
+
+.footer__about h3,
+.footer__contact h3 {
+    font-size: 12px;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.footer__about {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer__about a {
+    text-decoration: none;
+    color: #ccc;
+    font-size: 11px;
+}
+
+.footer__contact p {
+    color: #ccc;
+    font-size: 11px;
+    line-height: 18px;
+}
+
+.footer__contact .number {
+    margin-top: 10px;
+}
+
+.socials {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 65px;
+}
+
+.socials a {
+    width: 21px;
+    height: 21px;
+    background-color: #fff;
+    color: #222;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.footer__bottom {
+    height: 53px;
+    border-top: 1px solid #555;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer__bottom p {
+    color: #ccc;
+    font-size: 10px;
+}
